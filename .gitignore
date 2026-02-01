@@ -22,3 +22,28 @@ datasets/
 
 # Local config (paths)
 config/paths.yaml
+
+# Notebook output / scratch
+outputs/
+data/derived/_scratch/
+*.log
+
+# If you ever save extracted text (avoid committing it)
+*.txt
+*.html
+*.xhtml
+
+# Large binary arrays (if you save embeddings etc.)
+*.npy
+*.npz
+*.pt
+*.bin
+
+# Jupyter / IPython
+.profile_default/
+.ipython/
+
+# Windows cruft
+ehthumbs.db
+Desktop.ini
+
